@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[oc]
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+.env
+.venv
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Data files
+app/data/arxiv/**/*.pdf
+app/data/arxiv/**/*.txt
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.db
+*.sqlite3
+
+# Vector stores and embeddings
+app/chroma_kb/
+app/chroma_kb2/
+app/kb/
+*.faiss
+*.pkl
+*.bin
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# Local development
+*.local
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Project specific
+notebooks/*.pdf
+notebooks/*.png
+notebooks/*.jpg
+notebooks/*.jpeg
+notebooks/*.gif
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Build and release
+build/
+dist/
+*.egg-info/
+
